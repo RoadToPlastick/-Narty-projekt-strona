@@ -135,7 +135,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 "hard"
             ],
             "description": "Długie nartostrady w tym słynna Lolobrygida (4400m). Doskonałe warunki śniegowe w Karkonoszach.",
-            "link": "https://szrenicaski.pl/"
+            "link": "https://szrenicaskiarena.pl/"
         },
         {
             "id": "master-ski-tylicz",
