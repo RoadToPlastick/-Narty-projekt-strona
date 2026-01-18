@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stoki Narciarskie w Polsce | Premium Ski Guide</title>
+    <meta name="description"
+        content="Odkryj najlepsze stoki narciarskie w Polsce. Interaktywna mapa, szczegółowe informacje i nowoczesny design.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Odkryj Polskie Góry</h1>
+            <p class="subtitle">Twój przewodnik po najlepszych stokach narciarskich</p>
+
+            <div class="search-container">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <input type="text" id="searchInput" placeholder="Szukaj stoku, miasta lub regionu...">
+            </div>
+        </div>
+        <div class="scroll-down">
+            <i class="fa-solid fa-chevron-down"></i>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="filters-section">
+            <div class="filter-group">
+                <label>Region</label>
+                <select id="regionFilter">
+                    <option value="all">Wszystkie</option>
+                    <option value="Dolnośląskie">Dolnośląskie</option>
+                    <option value="Małopolskie">Małopolskie</option>
+                    <option value="Śląskie">Śląskie</option>
+                    <option value="Podkarpackie">Podkarpackie</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label>Trudność</label>
+                <select id="difficultyFilter">
+                    <option value="all">Wszystkie</option>
+                    <option value="easy">Łatwe (Niebeskie)</option>
+                    <option value="medium">Średnie (Czerwone)</option>
+                    <option value="hard">Trudne (Czarne)</option>
+                </select>
+            </div>
+        </section>
+
+        <section id="map-section" class="map-container">
+            <!-- Map will be inserted here -->
+        </section>
+
+        <section class="results-header">
+            <h2 id="resultsCount">Wszystkie stoki</h2>
+            <div class="view-toggle">
+                <button class="active" id="gridViewBtn"><i class="fa-solid fa-grid-2"></i></button>
+            </div>
+        </section>
+
+        <div id="slopesGrid" class="slopes-grid">
+            <!-- Cards will be injected by JS -->
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Ski Slopes Poland. Designed with <i class="fa-solid fa-heart" style="color: #e74c3c;"></i> for
+            skiers.</p>
+    </footer>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+    <!-- App JS -->
+    <script src="app.js"></script>
+</body>
+
+</html>
